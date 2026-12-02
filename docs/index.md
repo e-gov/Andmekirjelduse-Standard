@@ -97,7 +97,7 @@ Andmekataloogi sõnastiku DCAT paljud kirjelduselemendid on seotud kirjeldusstan
 Sõnastike kirjelduselementide osas on arvestatud Eesti standardiks üle võetud rahvusvahelise standardiga ISO 25964 „Tesaurused ja nende koostalitusvõime teiste sõnastikega.“[^6] Seda eelkõige kasutatava terminoloogia osas.
 
 [^1]: Avaliku sektori andmekogude osas on selleks infosüsteemiks [riigi infosüsteemi haldussüsteem](https://www.riha.ee/Avaleht) (RIHA). Avaandmete osas on selleks infosüsteemiks [Andmete teabevärav](https://andmed.eesti.ee/)(andmed.eesti.ee). 
-[^2]: [Data Catalog Vocabulary (DCAT) - Version 3](https://www.w3.org/TR/vocab-dcat-3/) (W3C Proposed Recommendation 13 June 2024)
+[^2]: [Data Catalog Vocabulary (DCAT) - Version 3](https://www.w3.org/TR/vocab-dcat-3/) (W3C Recommendation, 22. august 2024).
 [^3]: [DCAT Application Profile for data portals in Europe](https://interoperable-europe.ec.europa.eu/collection/semic-support-centre/solution/dcat-application-profile-data-portals-europe/release/300)(DCAT-AP 3.0.0)
 [^4]: [Dublin Core Metadata Innovation (DCMI)](https://www.dublincore.org/)
 [^5]: EVS-ISO 15836-1:2019 Informatsioon ja dokumentatsioon. Dublin Core’i metaandmeelemendid. Osa 1: Põhielemendid (kehtiv alates 15.05.2019) ja EVS-ISO 15836-2:2023 Osa 2: DCMI atribuudid ja klassid (kehtiv alates 02.05.2023).
@@ -185,10 +185,10 @@ flowchart LR
   click Tabel "#26-andmebaasi-tabeli-kirjeldus" "Ava andmetabeli kirjeldus" _self
   click Element "#27-andmeelemendi-kirjeldus" "Ava andmeelemendi kirjeldus" _self
   click Grupp "#28-andmeelementide-grupp" "Ava andmeelementide grupi kirjeldus" _self
-  click Andmesonastik "#31-andmesonastiku-kirjeldus" "Ava andmesõnastiku kirjeldus" _self
-  click AndmeTermin "#32-andmesonastiku-termini-kirjeldus" "Ava andmesõnastiku termini kirjeldus" _self
-  click Arisonastik "#33-arisonastiku-kirjeldus" "Ava ärisõnastiku kirjeldus" _self
-  click AriTermin "#34-arisonastiku-termini-kirjeldus" "Ava ärisõnastiku termini kirjeldus" _self
+  click Andmesonastik "#31-andmesõnastiku-kirjeldus" "Ava andmesõnastiku kirjeldus" _self
+  click AndmeTermin "#32-andmesõnastiku-termini-kirjeldus" "Ava andmesõnastiku termini kirjeldus" _self
+  click Arisonastik "#33-ärisõnastiku-kirjeldus" "Ava ärisõnastiku kirjeldus" _self
+  click AriTermin "#34-ärisõnastiku-termini-kirjeldus" "Ava ärisõnastiku termini kirjeldus" _self
 
 ```
 
@@ -250,7 +250,7 @@ Andmestik (Dataset) on terviklikult identifitseeritav ja hallatav andmete kogum.
 
 ### 1.3.5 Alamandmestik
 
-Alamandmestik on objektitüübina sarnane andmestikuga. Vajadus alamandmetiku eristamiseks tuleneb sellest, et andmekogudes (infosüsteemides, andmebaasides) on loogiliselt või tehniliselt eristuvad osad, mida on otstarbekas hallata eraldi. Need võivad olla hulk tabeleid või terve skeem relatsioonilises andmebaasis.
+Alamandmestik on objektitüübina sarnane andmestikuga. Vajadus alamandmestiku eristamiseks tuleneb sellest, et andmekogudes (infosüsteemides, andmebaasides) on loogiliselt või tehniliselt eristuvad osad, mida on otstarbekas hallata eraldi. Need võivad olla hulk tabeleid või terve skeem relatsioonilises andmebaasis.
 
 DCATis alamandmestiku klassi ei ole. Käesolevasse standardisse on see lisatud andmekogude (andmebaaside) loogilise või füüsilise haldamise lihtsustamise jaoks ehk konkreetselt selleks, kuidas on otstarbekas luua seos andmekataloogi ja andmebaasi osa vahel ja seda hallata. Osalt tuleneb vajadus ka sellest, et õiguslikult reguleeritud andmekogu, see tähendab andmete struktuur, mille kohta on andmekogu põhimäärus, võib mõnel juhul sisaldada tegelikult üsna eraldi ’töötavaid’ osasid. Just selliseid osasid ongi praktikas otstarbekas hallata kui alamandmestikke.
 
@@ -259,7 +259,7 @@ DCATis alamandmestiku klassi ei ole. Käesolevasse standardisse on see lisatud a
 
 Levitus (Distribution) on andmestiku salvestamiseks või edastamiseks tehtav andmete tehniline esitus, konkreetseks kasutusjuhuks mõeldud andmestiku terviklik või osaline väljavõte või kasutusmeetod. Levitus võib olla näiteks fail, tabel või teenus. Sageli ongi tegemist eri vormingutes ettevalmistatud failidega.
 
-Levituse kirjeldamisel lähtutakse standardi DCAT 3.0 versioonist. Levituse kirjeldus võimaldab edasi anda täpsemat teavet andmestiku vormingu ja taaskasutamise tingimuste kohta. Levitus on DCATis rangelt eraldi olemina, millele saab kirjeldada pealkirja (title) nagu see on andmestikul. Eesti andmekirjelduse standardis käsitletakse levitust seotuna andmestikuga. Andmestikus on selleks kirjelduselement, mis viitab levitusele. Andmehalduse määruse ja väärtuslike andmetike rakendusmääruse skoobis olevate andmestike kirjeldamisel on kohustuslik vähemalt ühe levituse kirjeldamine.
+Levituse kirjeldamisel lähtutakse standardi DCAT 3.0 versioonist. Levituse kirjeldus võimaldab edasi anda täpsemat teavet andmestiku vormingu ja taaskasutamise tingimuste kohta. Levitus on DCATis rangelt eraldi olemina, millele saab kirjeldada pealkirja (title) nagu see on andmestikul. Eesti andmekirjelduse standardis käsitletakse levitust seotuna andmestikuga. Andmestikus on selleks kirjelduselement, mis viitab levitusele. Andmehalduse määruse ja väärtuslike andmestike rakendusmääruse skoobis olevate andmestike kirjeldamisel on kohustuslik vähemalt ühe levituse kirjeldamine.
 
 **DCAT määratlus**
 - Andmestiku kindlakujuline esitus. Andmestik võib olla kättesaadav mitmel erineval serialiseeritud kujul, nagu loomulikus keeles, meedia tüübis või vormingus, organiseerituna skeemi, ajalises ulatuses või ruumilises resolutsioonis, detailsuses või profiilis (mida saab täpsustada).[^12]
@@ -289,7 +289,7 @@ Standardis on kirjelduselemendid esitatud andmekataloogi vaatest eesmärgiga and
 
 ### 1.3.9 Andmeelementide grupp
 
-Andmeelementide grupi moodustavad sisuliselt seotud andmeelemendid. Tavaliselt on normaalkujule viidud relatsioonilises andmebaasis sisuliselt grupeeruvad elemendid eraldi tabelites. Vajadus andmeelemente grupeerida tuleneb vajadusest mõista sisuliselt kokku kuuluvaid, kuid tehniliselt laiali olevate andmeelementide tähendust. Ei ole aga ka välistatud juhud, kus tabeli moodustavadki grupeeruvad andmeeleemendid. Näiteks on koha-aadress eraldi tabelis.
+Andmeelementide grupi moodustavad sisuliselt seotud andmeelemendid. Tavaliselt on normaalkujule viidud relatsioonilises andmebaasis sisuliselt grupeeruvad elemendid eraldi tabelites. Vajadus andmeelemente grupeerida tuleneb vajadusest mõista sisuliselt kokku kuuluvaid, kuid tehniliselt laiali olevate andmeelementide tähendust. Ei ole aga ka välistatud juhud, kus tabeli moodustavadki grupeeruvad andmeelemendid. Näiteks on koha-aadress eraldi tabelis.
 
 Tehniliselt on relatsioonilises andmebaasis loogilist kirjet moodustavad tunnused tavaliselt eri veergudes. Samas kirje võib olla ühe või mitme objekti ja toimunud sündmuse kohta. Näiteks lapse sünnil on ema ja laps oma tunnustega ning mitmesugused sünniga seotud tunnused. Need moodustavad loomulikke ja koos kasutatavaid või ainult koos sisulist tähendust omavaid gruppe.
 
@@ -331,7 +331,7 @@ Sõnastikud koosnevad terminitest. Terminid on mõistete sõnalised esitused. Ha
 
 Andmesõnastiku termin on sõna või fraas, mis võib olla kindla määratlusega ja kindlast terminiallikast või ka mingi üldkeele sõna, millel definitsioon puudub. Kui definitsioon puudub või on tegu sõna või fraasiga, mida pole mõistlik määratleda, võib sel olla sõnaseletus.
 
-Andmeelement võib olla tähistatud tähendust omava ja arusaadava sõnaga, aga võib olla ka akronüüm, lühend või muu sõne, mis on masinloetav, kuid pole lisaselgitusteta mõistetav. Andmeelemendi tähis on sageli andmemudelis ning võib seetõttu olla inglise keelne. Lisaks tähisele on andmeelemendil kirjeldus, mille aluseks on andmemudel ja mis sageli on andmebaasis andmeelemendi kommentaarina. Praktiline on teha andmeelementidele nimetused (pealkirjad) ning esitata need andmesõnastiku terminitena. Andmesõnastiku terminile lisatakse vajadusel määratlus või selgitus. Andmeelemendi kirjeldus võib sisaldada sõnu, millest andmesõnastiku termin moodustub. Andmesõnastiku terminid on soovitatav luua konteksti avavalt, mis tähendab, et need on pigem liitterminid või terved terminifraasid. Andmesõnastiku terminites kajastuvad mõisted, mille kohta need terminid käivad.
+Andmeelement võib olla tähistatud tähendust omava ja arusaadava sõnaga, aga võib olla ka akronüüm, lühend või muu sõne, mis on masinloetav, kuid pole lisaselgitusteta mõistetav. Andmeelemendi tähis on sageli andmemudelis ning võib seetõttu olla inglise keelne. Lisaks tähisele on andmeelemendil kirjeldus, mille aluseks on andmemudel ja mis sageli on andmebaasis andmeelemendi kommentaarina. Praktiline on teha andmeelementidele nimetused (pealkirjad) ning esitada need andmesõnastiku terminitena. Andmesõnastiku terminile lisatakse vajadusel määratlus või selgitus. Andmeelemendi kirjeldus võib sisaldada sõnu, millest andmesõnastiku termin moodustub. Andmesõnastiku terminid on soovitatav luua konteksti avavalt, mis tähendab, et need on pigem liitterminid või terved terminifraasid. Andmesõnastiku terminites kajastuvad mõisted, mille kohta need terminid käivad.
 
 Ärisõnastiku terminid esitavad mingi valdkonna, andmekogu, laiema protsessi (teenuse) ja harvem andmestike sarja või andmestiku oskussõnavara. Oskussõnavara esitamine andmestiku kirjelduses on tavalisem siis, kui tegemist on uuringut, analüüsi või statistikat esitava andmestikuga, kus tunnused (andmeelemendid) esitavad kindlate definitsioonidega näitajaid, arvandmeid, muutujaid.
 
@@ -435,7 +435,7 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 - [**DCAT Viide**](https://www.w3.org/TR/vocab-dcat-3/#Class:Dataset)
 - **Atribuudid**
-    - Selles klassis esinevad järgmised atribuudid: *[1. andmestiku identifikaator](#221-andmestiku-identifikaator), [2. andmete piirdaatumid](#222-andmete-piirdaatumid), [3. andmete uuendamise regulaarsus](#223-andmete-uuendamise-regulaarsus), [4. andmestiku seos teise andmestikuga](#224-andmestiku-seos-teise-andmestikuga), [4.1. seotud andmestiku identifikaator](#2241-seotud-andmestiku-identifikaator), [4.2. seose tüüp](#2242-seose-tuup), [6. andmete päritolu](#226-andmete-paritolu), [6.1. päritolu andmestiku pealkiri](#2261-paritolu-andmestiku-pealkiri), [6.2. päritolu andmestiku UUID](#2262-paritolu-andmestiku-uuid), [7. geograafiline kaetus](#227-geograafiline-kaetus), [7.1. asukoha nimetus](#2271-asukoha-nimetus), [7.2. asukoha koordinaadid](#2272-asukoha-koordinaadid), [8. avalikustamise kuupäev](#228-avalikustamise-kuupaev), [9. HVD kategooria](#229-hvd-kategooria), [10. juurdepääsutase](#2210-juurdepaasutase), [11. kasutusele võtmise kuupäev](#2211-kasutusele-votmise-kuupaev), [12. keel](#2212-keel), [13. kirjeldus](#2213-kirjeldus), [14. kirjelduse muutmiskuupäev](#2214-kirjelduse-muutmiskuupaev), [15. kohalduv õigusakt](#2215-kohalduv-oigusakt), [16. kontaktpunkt](#2216-kontaktpunkt), [16.1. kontakti nimi](#22161-kontakti-nimi), [16.2. kontakti e-posti aadress](#22162-kontakti-e-posti-aadress), [16.3. kontakti telefoninumber](#22163-kontakti-telefoninumber), [17. levituse identifikaator](#2217-levituse-identifikaator), [18. lühinimetus](#2218-luhinimetus), [19. muu identifikaator](#2219-muu-identifikaator), [19.1. muu identifikaatori tüüp](#22191-muu-identifikaatori-tuup), [19.2. muu identifikaatori väärtus](#22192-muu-identifikaatori-vaartus), [20. märksõna](#2220-marksona), [20.1. märksõna termin](#22201-marksona-termin), [20.2. märksõna URI](#22202-marksona-uri), [21. valdaja](#2221-valdaja), [22. pealkiri](#2222-pealkiri), [23. seotud tegevused](#2223-seotud-tegevused), [24. tüüp](#2224-tuup), [25. valdkond](#2225-valdkond), [25.1. ainevaldkond](#22251-ainevaldkond), [25.2. valdkonna URI](#22252-valdkonna-uri), [26. vastab standardile](#2226-vastab-standardile), [27. veebisait](#2227-veebisait), [28. õiguslik alus](#2228-oiguslik-alus), [28.1. õigusakti nimetus](#22281-oigusakti-nimetus), [28.2. õigusakti link](#22282-oigusakti-link)*
+    - Selles klassis esinevad järgmised atribuudid: *[1. andmestiku identifikaator](#221-andmestiku-identifikaator), [2. andmete piirdaatumid](#222-andmete-piirdaatumid), [3. andmete uuendamise regulaarsus](#223-andmete-uuendamise-regulaarsus), [4. andmestiku seos teise andmestikuga](#224-andmestiku-seos-teise-andmestikuga), [4.1. seotud andmestiku identifikaator](#2241-seotud-andmestiku-identifikaator), [4.2. seose tüüp](#2242-seose-tuup), [5. andmete päritolu](#225-andmete-paritolu), [5.1. päritolu andmestiku pealkiri](#2251-paritolu-andmestiku-pealkiri), [5.2. päritolu andmestiku UUID](#2252-paritolu-andmestiku-uuid), [6. ruumiline kaetus](#226-ruumiline-kaetus), [6.1. asukoha nimetus](#2261-asukoha-nimetus), [6.2. asukoha koordinaadid](#2262-asukoha-koordinaadid), [7. avalikustamise kuupäev](#227-avalikustamise-kuupaev), [8. HVD kategooria](#228-hvd-kategooria), [9. juurdepääsutase](#229-juurdepaasutase), [10. kasutusele võtmise kuupäev](#2210-kasutusele-votmise-kuupaev), [11. keel](#2211-keel), [12. kirjeldus](#2212-kirjeldus), [13. kirjelduse muutmiskuupäev](#2213-kirjelduse-muutmiskuupaev), [14. kohalduv õigusakt](#2214-kohalduv-oigusakt), [15. kontaktpunkt](#2215-kontaktpunkt), [15.1. kontakti nimi](#22151-kontakti-nimi), [15.2. kontakti e-posti aadress](#22152-kontakti-e-posti-aadress), [15.3. kontakti telefoninumber](#22153-kontakti-telefoninumber), [16. levituse identifikaator](#2216-levituse-identifikaator), [17. lühinimetus](#2217-luhinimetus), [18. muu identifikaator](#2218-muu-identifikaator), [18.1. muu identifikaatori tüüp](#22181-muu-identifikaatori-tuup), [18.2. muu identifikaatori väärtus](#22182-muu-identifikaatori-vaartus), [19. märksõna](#2219-marksona), [19.1. märksõna termin](#22191-marksona-termin), [19.2. märksõna URI](#22192-marksona-uri), [20. valdaja](#2220-valdaja), [21. pealkiri](#2221-pealkiri), [22. seos andmestike sarjaga](#2222-seos-andmestike-sarjaga), [23. seotud tegevused](#2223-seotud-tegevused), [24. tüüp](#2224-tuup), [25. valdkond](#2225-valdkond), [25.1. ainevaldkond](#22251-ainevaldkond), [25.2. valdkonna URI](#22252-valdkonna-uri), [26. vastab standardile](#2226-vastab-standardile), [27. veebisait](#2227-veebisait), [28. õiguslik alus](#2228-oiguslik-alus), [28.1. õigusakti nimetus](#22281-oigusakti-nimetus), [28.2. õigusakti link](#22282-oigusakti-link)*
 
 ---
 
@@ -455,14 +455,22 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 2 | **andmete piirdaatumid** | [Period of time](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Periodoftime) | 0..1 | Ajavahemik, mille kohta on andmed olemas ja/või avaldatud. Ajavahemiku algus- ja lõppdaatum esitatakse ISO 8601-1 kohaselt aasta (AAAA), kuu (AAAA-KK) või päeva (AAAA-KK-PP) täpsusega. Lõppdaatum võib puududa. **Märkus** 1: andmete piirdaatumeid ei tohi segi ajada andmekogumise või -sisestamise piirdaatumitega, samuti andmestiku kasutusele võtmise kuupäevaga. **Märkus** 2: algusdaatumiks arvatakse kirje tegemise (dokumenteerimise) fakti või aega, mitte seotud aeg minevikust (näiteks hoone ehitamine aastal 1882). Lõppdaatumi märkimine on võimalik ja tarvilik ainult lõpetatud andmestike kirjeldamisel. | viide: [dcterms:temporal](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#temporal)<br>- DCAT: [temporal coverage](https://www.w3.org/TR/vocab-dcat-3/#Property:dataset_temporal)<br>- DCAT-AP: [temporal coverage](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.temporalcoverage)<br>vahemik: <br>- DCAT:(RDF) [dcterms:PeriodOfTime](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#PeriodOfTime)<br>- DCAT-AP: [Period of time](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Periodoftime) |
+| 2 | **andmete piirdaatumid** | [Period of time](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Periodoftime) | 0..1 | Ajavahemik, mille jooksul on loodud andmestikus sisalduv algne teave (dokumendid või kirjed). Algus- ja lõppdaatum määratakse vastavalt varaseima ja hiliseima teabekirje loomise aja järgi. Piirdaatumite määramisel ei arvestata teabes kirjeldatud sündmuse ega hilisema digiteerimise aega. Algselt digitaalse teabe puhul lähtutakse digitaalse kirje loomise ajast. Daatumeid võib esitada aasta (AAAA), kuu (AAAA-KK) või päeva (AAAA-KK-PP) täpsusega. Aktiivselt täiendatava andmestiku puhul võib lõppdaatum puududa. | viide: [dcterms:temporal](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#temporal)<br>- DCAT: [temporal coverage](https://www.w3.org/TR/vocab-dcat-3/#Property:dataset_temporal)<br>- DCAT-AP: [temporal coverage](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.temporalcoverage)<br>vahemik:<br>- DCAT:(RDF) [dcterms:PeriodOfTime](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#PeriodOfTime)<br>- DCAT-AP: [Period of time](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Periodoftime) |
 
 !!! example "Näited"
-    1993-11-05/2007-06-30  
-    Selgitus: Andmestik katab sisus perioodi 1993-11-05/2007-06-30, mis on kohane ka piirdaatumitena märkimiseks, kuigi andmete avalikustamine toimus alles aastal 2003.
+    **Algselt digitaalne andmestik**
 
-    1993-11/  
-    Selgitus: Andmestiku andmed hõlmavad perioodi alates 1993. aasta novembrist. Algusdaatum on esitatud kuu täpsusega ning lõppdaatum on määramata.
+    Algusdaatum: 1993-11-05  
+    Lõppdaatum: 2007-06-30
+
+    Selgitus: andmestiku kirjed loodi nimetatud ajavahemikus.
+
+    **Hiljem digiteeritud dokument**
+
+    Algusdaatum: 1920  
+    Lõppdaatum: 1920
+
+    Selgitus: hoone ehitati 1880. aastal, selle kohta koostati üks paberdokument 1920. aastal ja see digiteeriti 2026. aastal. Piirdaatumid lähtuvad algdokumendi loomise ajast.
 
 ---
 
@@ -484,7 +492,7 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 | 4 | **andmestiku seos teise andmestikuga** | - | 0..n | Teave kirjeldatava andmestikuga hierarhiliselt või ajaliselt seotud teiste andmestike kohta. | viide: [dcterms:relation](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#relation) |
 
 !!! example "Näide"
-    b49f330-e207-430e-87dd-ca8d5859438b; isPartOf  
+    8b49f330-e207-430e-87dd-ca8d5859438b; isPartOf  
     Selgitus: kirjeldatav andmestik “Riigikogu valimiste andmed” on osa (isPartOf) andmestikust “Valimiste andmed” (identifikaatoriga: 8b49f330-e207-430e-87dd-ca8d5859438b)
 
 ---
@@ -512,11 +520,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="226-andmete-paritolu"></a>
+<a id="225-andmete-paritolu"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 6 | **andmete päritolu** | - | 0..n | Teise andmestiku pealkiri, mida on kasutatud kirjeldatava andmestiku loomiseks ja/või täiendamiseks. **Märkus**: Mitte segi ajada andmestiku seostega isPartOf ja hasPart, mille abil seotakse omavahel andmestiku ülem- ja alamkomponendid. | viide: [dcterms:source](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#source) |
+| 5 | **andmete päritolu** | - | 0..n | Teise andmestiku pealkiri, mida on kasutatud kirjeldatava andmestiku loomiseks ja/või täiendamiseks. **Märkus**: Mitte segi ajada andmestiku seostega isPartOf ja hasPart, mille abil seotakse omavahel andmestiku ülem- ja alamkomponendid. | viide: [dcterms:source](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#source) |
 
 !!! example "Näide"
     Taimekasvatus  
@@ -526,11 +534,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="2261-paritolu-andmestiku-pealkiri"></a>
+<a id="2251-paritolu-andmestiku-pealkiri"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 6.1 | **päritolu andmestiku pealkiri** | [Provenance Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#ProvenanceStatement) | 1..1 | Andmekogu korral on andmestiku pealkirjaks selle pidamist reguleerivas õigusaktis toodud ametlik nimetus. Muu andmestiku puhul selle praktikas kasutatav täielik nimetus. Üksikutest tabelitest koosneva andmestike defineerimisel tuleb pealkirjastamisel lähtuda tabelite pealkirjastamise reeglitest. | viide:<br>- DCAT-AP: [provenance](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#provenance)<br>vahemik:<br>- DCAT-AP: [Provenance Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#ProvenanceStatement) |
+| 5.1 | **päritolu andmestiku pealkiri** | [Provenance Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#ProvenanceStatement) | 1..1 | Andmekogu korral on andmestiku pealkirjaks selle pidamist reguleerivas õigusaktis toodud ametlik nimetus. Muu andmestiku puhul selle praktikas kasutatav täielik nimetus. Üksikutest tabelitest koosneva andmestike defineerimisel tuleb pealkirjastamisel lähtuda tabelite pealkirjastamise reeglitest. | viide:<br>- DCAT-AP: [provenance](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#provenance)<br>vahemik:<br>- DCAT-AP: [Provenance Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#ProvenanceStatement) |
 
 !!! example "Näide"
     Taimekasvatus  
@@ -538,11 +546,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="2262-paritolu-andmestiku-uuid"></a>
+<a id="2252-paritolu-andmestiku-uuid"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 6.2 | **päritolu andmestiku UUID** | - | 0..1 | Vastavalt kokkuleppele konstrueeritud viide UUID-vormingus. | - |
+| 5.2 | **päritolu andmestiku UUID** | - | 0..1 | Vastavalt kokkuleppele konstrueeritud viide UUID-vormingus. | - |
 
 !!! example "Näide"
     b49f3300-e207-430e-87dd-ca8d5859427b
@@ -550,19 +558,19 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="227-geograafiline-kaetus"></a>
+<a id="226-ruumiline-kaetus"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 7 | **geograafiline kaetus** | [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) | 0..n | Andmetega kaetud piirkond või asukoht. **Märkus**: geograafilise kaetuse märkimisel tuleb kasutada piirkonna tekstilist nimetust (näiteks: “Harju maakond”) ja/või bounding box vormingus koordinaatide esitust. **Märkus**: kui geograafiline kaetus on märkimata, arvestatakse selle väärtuseks vaikimisi „kogu Eesti“. | - |
+| 6 | **ruumiline kaetus** | [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) | 0..n | Andmetega kaetud piirkond või asukoht. **Märkus**: ruumilise kaetuse märkimisel tuleb kasutada piirkonna tekstilist nimetust (näiteks: “Harju maakond”) ja/või bounding box vormingus koordinaatide esitust. **Märkus**: kui ruumiline kaetus on märkimata, arvestatakse selle väärtuseks vaikimisi „kogu Eesti“. | - |
 
 ---
 
-<a id="2271-asukoha-nimetus"></a>
+<a id="2261-asukoha-nimetus"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 7.1 | **asukoha nimetus** | [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) | 0..1 | Piirkonna või asukoha sõnaline nimetus. Eesti asukohtade märkimisel on soovituslik kasutada EHAK ja KNR väärtusi.[^22] Välismaiste asukohtade märkimisel on soovituslik kasutada GeoNames loetelu.[^23] **Märkus**: Eesti andmestike puhul on üldjuhul kohane märkida piirkond riigi, maakonna või kohaliku omavalitsuse tasemel. | viide: [dcterms:spatial](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#spatial)<br>- DCAT: [spatial/geographic coverage](https://www.w3.org/TR/vocab-dcat-3/#Property:dataset_spatial)<br>- DCAT-AP: [geographical coverage](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.geographicalcoverage)<br>vahemik: <br>- DCAT:(RDF) [dcterms:Location](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#Location)<br>- DCAT-AP: [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) |
+| 6.1 | **asukoha nimetus** | [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) | 0..1 | Piirkonna või asukoha sõnaline nimetus. Eesti asukohtade märkimisel on soovituslik kasutada EHAK ja KNR väärtusi.[^22] Välismaiste asukohtade märkimisel on soovituslik kasutada GeoNames loetelu.[^23] **Märkus**: Eesti andmestike puhul on üldjuhul kohane märkida piirkond riigi, maakonna või kohaliku omavalitsuse tasemel. | viide: [dcterms:spatial](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#spatial)<br>- DCAT: [spatial/geographic coverage](https://www.w3.org/TR/vocab-dcat-3/#Property:dataset_spatial)<br>- DCAT-AP: [geographical coverage](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.geographicalcoverage)<br>vahemik: <br>- DCAT:(RDF) [dcterms:Location](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#Location)<br>- DCAT-AP: [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) |
 
 !!! example "Näide"
     kogu Eesti;  
@@ -570,11 +578,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="2272-asukoha-koordinaadid"></a>
+<a id="2262-asukoha-koordinaadid"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 7.2 | **asukoha koordinaadid** | - | 0..1 | Piirkonna või asukoha määratlus koordinaatsüsteemis. Asukoha koordinaadid tuleb märkida *bounding box* kujul… Koordinaadid tuleb esitada WGS 84 kümnendkraadides vähemalt kahe kümnendkoha täpsusega. **Märkus**: In-ADS kasutamisel esitatakse koordinaadid automaatselt. | - |
+| 6.2 | **asukoha koordinaadid** | - | 0..1 | Piirkonna või asukoha määratlus koordinaatsüsteemis. Asukoha koordinaadid tuleb märkida *bounding box* kujul. Koordinaadid tuleb esitada WGS 84 kümnendkraadides vähemalt kahe kümnendkoha täpsusega. **Märkus**: In-ADS kasutamisel esitatakse koordinaadid automaatselt. | - |
 
 !!! example "Näide"
     "x": "6456676.27"  
@@ -584,22 +592,22 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="228-avalikustamise-kuupaev"></a>
+<a id="227-avalikustamise-kuupaev"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 8 | **avalikustamise kuupäev** | [Temporal Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#TemporalLiteral) | 0..1 | Ametliku avalikustamise kuupäev. Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP). **Märkus**: on kasutusel avaandmete puhul. | viide: [dcterms:issued](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#issued)<br>- DCAT: [release date](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_release_date)<br>- DCAT-AP: [release date](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.releasedate)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Temporal Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#TemporalLiteral) |
+| 7 | **avalikustamise kuupäev** | [Temporal Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#TemporalLiteral) | 0..1 | Ametliku avalikustamise kuupäev. Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP). **Märkus**: on kasutusel avaandmete puhul. | viide: [dcterms:issued](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#issued)<br>- DCAT: [release date](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_release_date)<br>- DCAT-AP: [release date](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.releasedate)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Temporal Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#TemporalLiteral) |
 
 !!! example "Näide"
     2022-05-25
 
 ---
 
-<a id="229-hvd-kategooria"></a>
+<a id="228-hvd-kategooria"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 9 | **HVD kategooria** | - | 0..n | Väärtusliku andmestiku (HVD – *high value dataset*) kategooria vastavalt rakendusmäärusele.[^24] | - |
+| 8 | **HVD kategooria** | - | 0..n | Väärtusliku andmestiku (HVD – *high value dataset*) kategooria vastavalt rakendusmäärusele.[^24] | - |
 
 !!! example "Näide"
     high-value-dataset-category.rdf  
@@ -612,11 +620,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="2210-juurdepaasutase"></a>
+<a id="229-juurdepaasutase"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 10 | **juurdepääsutase** | [Rights Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Rightsstatement) | 0..1 | Andmestiku juurdepääsutaseme kirjeldus.[^25] Juurdepääsutaseme kirjeldamisel tuleb rakendada kontrollitud sõnastiku väärtuseid (confidential, non-public, public, restricted, sensitive). Märkus: Juurdepääsutaseme märkimine on kohustuslik andmehalduse määruse skoopi kuuluvate andmestike puhul.[^26] **Märkus**: Eestis on üldjuhul juurdepääsutaseme märkimisel vaja kasutada väärtusi “avalik” või “piiratud”. | viide: [dcterms:accessRights](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#accessRights)<br>- DCAT: [access rights](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_access_rights)<br>- DCAT-AP: [access rights](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.accessrights)<br>vahemik: <br>- DCAT:(RDF) [rdfs:RightsStatement](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#RightsStatement)<br>- DCAT-AP: [Rights Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Rightsstatement) |
+| 9 | **juurdepääsutase** | [Rights Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Rightsstatement) | 0..1 | Andmestiku juurdepääsutaseme kirjeldus.[^25] Juurdepääsutaseme kirjeldamisel tuleb rakendada kontrollitud sõnastiku väärtuseid (confidential, non-public, public, restricted, sensitive). Märkus: Juurdepääsutaseme märkimine on kohustuslik andmehalduse määruse skoopi kuuluvate andmestike puhul.[^26] **Märkus**: Eestis on üldjuhul juurdepääsutaseme märkimisel vaja kasutada väärtusi “avalik” või “piiratud”. | viide: [dcterms:accessRights](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#accessRights)<br>- DCAT: [access rights](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_access_rights)<br>- DCAT-AP: [access rights](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.accessrights)<br>vahemik: <br>- DCAT:(RDF) [rdfs:RightsStatement](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#RightsStatement)<br>- DCAT-AP: [Rights Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Rightsstatement) |
 
 !!! example "Näide"
     avalik  
@@ -624,34 +632,34 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="2211-kasutusele-votmise-kuupaev"></a>
+<a id="2210-kasutusele-votmise-kuupaev"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 11 | **kasutusele võtmise kuupäev** | - | 0..1 | Andmestiku elektroonilise pidamise algusaeg… Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP).[^27] **Märkus**: mitte segi ajada elemendiga „andmete piirdaatumid“. **Märkus**: on kohustuslik andmekogude jaoks, milles see on andmekogu kasutusele võtmise kuupäev. | - |
+| 10 | **kasutusele võtmise kuupäev** | - | 0..1 | Andmestiku elektroonilise pidamise algusaeg. Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP).[^27] **Märkus**: mitte segi ajada elemendiga „andmete piirdaatumid“. **Märkus**: on kohustuslik andmekogude jaoks, milles see on andmekogu kasutusele võtmise kuupäev. | - |
 
 !!! example "Näide"
     2010-01-01  
-    Selgitus: ... sobiv aasta on 2010; samas paberkujul olid andmed olemas 1992. aastast.
+    Selgitus: andmestiku elektrooniline pidamine algas 2010. aastal, kuigi paberkujul olid andmed olemas juba 1992. aastast.
 
 ---
 
-<a id="2212-keel"></a>
+<a id="2211-keel"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 12 | **keel** | [Linguistic system](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Linguisticsystem) | 0..n | Andmestikus kasutatud keel(ed). Kui kirjeldus pole täidetud, eeldatakse vaikimisi eesti keele kasutamist. Andmevahetuses kasutatakse ISO 639-2 kolmetähelisi keele koode.[^28] | viide: [dcterms:language](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#language)<br>- DCAT: [language](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_language)<br>- DCAT-AP: [language](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.language)<br>vahemik: <br>- DCAT:(RDF) [rdfs:LinguisticSystem](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#LinguisticSystem)<br>- DCAT-AP: [Linguistic system](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Linguisticsystem) |
+| 11 | **keel** | [Linguistic system](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Linguisticsystem) | 0..n | Andmestikus kasutatud keel(ed). Kui kirjeldus pole täidetud, eeldatakse vaikimisi eesti keele kasutamist. Andmevahetuses kasutatakse ISO 639-2 kolmetähelisi keele koode.[^28] | viide: [dcterms:language](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#language)<br>- DCAT: [language](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_language)<br>- DCAT-AP: [language](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.language)<br>vahemik: <br>- DCAT:(RDF) [rdfs:LinguisticSystem](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#LinguisticSystem)<br>- DCAT-AP: [Linguistic system](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Linguisticsystem) |
 
 !!! example "Näide"
     est, ukr
 
 ---
 
-<a id="2213-kirjeldus"></a>
+<a id="2212-kirjeldus"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 13 | **kirjeldus** | [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) | 1..1 | Andmete sisuline lühikirjeldus ja andmetega seotud üldiste eesmärkide kirjeldus. Andmekogu kirjeldus on selle asutamise õigusaktis toodud andmete kogumise eesmärk ja andmestiku sisu kirjeldus. Märkus: mitte segi ajada elemendiga „koostamiseesmärk“, mille abil kajastatakse (organisatsiooni) funktsioone ja tegevusi, mille käigus andmed tekivad. | viide: [dcterms:description](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#description)<br>- DCAT: [description](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_description)<br>- DCAT-AP: [description](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.description)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) |
+| 12 | **kirjeldus** | [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) | 1..1 | Andmete sisuline lühikirjeldus ja andmetega seotud üldiste eesmärkide kirjeldus. Andmekogu kirjeldus on selle asutamise õigusaktis toodud andmete kogumise eesmärk ja andmestiku sisu kirjeldus. Märkus: mitte segi ajada elemendiga „koostamiseesmärk“, mille abil kajastatakse (organisatsiooni) funktsioone ja tegevusi, mille käigus andmed tekivad. | viide: [dcterms:description](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#description)<br>- DCAT: [description](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_description)<br>- DCAT-AP: [description](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.description)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) |
 
 !!! example "Näide"
     Ehitisregister on andmekogu, mille eesmärk on hoida, anda ja avalikustada teavet kavandatavate, ehitatavate ja olemasolevate ehitiste ning nendega seotud menetluste kohta.  
@@ -659,22 +667,22 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="2214-kirjelduse-muutmiskuupaev"></a>
+<a id="2213-kirjelduse-muutmiskuupaev"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 14 | **kirjelduse muutmiskuupäev** | [Temporal Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#TemporalLiteral) | 0..1 | Andmestiku kirjelduse viimase muutmise kuupäev. Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP). **Märkus**: Eesti andmekirjelduse standardis esitatakse kirjelduse muutmiskuupäev andmestiku kirjelduse juures, kuna kataloogikirjet (Catalog Record) ei käsitleta eraldi olemina. DCAT-is ja DCAT-AP-s kuulub metaandmekirje muutmiskuupäev kataloogikirje juurde ning seda eristatakse andmestiku enda muutmiskuupäevast. | viide: [dcterms:modified](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#modified)<br>- DCAT: [update/modification date (Catalog Record)](https://www.w3.org/TR/vocab-dcat-3/#Property:record_update_date)<br>- DCAT-AP: [modification date (Catalogue Record)](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#CatalogueRecord.modificationdate)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Temporal Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#TemporalLiteral) |
+| 13 | **kirjelduse muutmiskuupäev** | [Temporal Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#TemporalLiteral) | 0..1 | Andmestiku kirjelduse viimase muutmise kuupäev. Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP). **Märkus**: Eesti andmekirjelduse standardis esitatakse kirjelduse muutmiskuupäev andmestiku kirjelduse juures, kuna kataloogikirjet (Catalog Record) ei käsitleta eraldi olemina. DCAT-is ja DCAT-AP-s kuulub metaandmekirje muutmiskuupäev kataloogikirje juurde ning seda eristatakse andmestiku enda muutmiskuupäevast. | viide: [dcterms:modified](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#modified)<br>- DCAT: [update/modification date (Catalog Record)](https://www.w3.org/TR/vocab-dcat-3/#Property:record_update_date)<br>- DCAT-AP: [modification date (Catalogue Record)](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#CatalogueRecord.modificationdate)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Temporal Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#TemporalLiteral) |
 
 !!! example "Näide"
     2020-05-25
 
 ---
 
-<a id="2215-kohalduv-oigusakt"></a>
+<a id="2214-kohalduv-oigusakt"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 15 | **kohalduv õigusakt** | [Legal Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LegalResource) | 0..n | Viide andmestikule kohalduvale õigusaktile, mis reguleerib andmestiku avaldamist ja sellele kohalduvaid nõudeid. Kohalduva õigusakti märkimine on kohustuslik kõrgväärtuslike andmestike rakendusmääruse (HVD), avaandmete direktiivi (ODD) ja Euroopa andmehalduse määruse (DGA) kohaldamisalasse kuuluvate andmestike puhul. Kirjelduselementi võib kasutada ka muude õigusaktide (näiteks INSPIRE) kohaldumisel. | viide:<br>- DCAT-AP: [applicable legislation](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.applicablelegislation)<br>vahemik:<br>- DCAT-AP: [Legal Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LegalResource) |
+| 14 | **kohalduv õigusakt** | [Legal Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LegalResource) | 0..n | Viide andmestikule kohalduvale õigusaktile, mis reguleerib andmestiku avaldamist ja sellele kohalduvaid nõudeid. Kohalduva õigusakti märkimine on kohustuslik kõrgväärtuslike andmestike rakendusmääruse (HVD), avaandmete direktiivi (ODD) ja Euroopa andmehalduse määruse (DGA) kohaldamisalasse kuuluvate andmestike puhul. Kirjelduselementi võib kasutada ka muude õigusaktide (näiteks INSPIRE) kohaldumisel. | viide:<br>- DCAT-AP: [applicable legislation](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.applicablelegislation)<br>vahemik:<br>- DCAT-AP: [Legal Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LegalResource) |
 
 !!! example "Näited"
     http://data.europa.eu/eli/reg_impl/2023/138/oj  
@@ -688,11 +696,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="2216-kontaktpunkt"></a>
+<a id="2215-kontaktpunkt"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 16 | **kontaktpunkt** | [Kind](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Kind) | 0..n | Andmestiku kontakt: organisatsioon või üksikisik ning alamelementidena kontaktandmed.[^29] **Märkus**: kasutatakse vCard ontoloogiat, millest omakorda on kasutusel kolm alamelementi (nimi, e-posti aadress, telefoninumber).[^30] | viide: [dcat:contactPoint](https://www.w3.org/ns/dcat#contactPoint)<br>- DCAT: [contact point](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_contact_point)<br>- DCAT-AP: [contact point](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.contactpoint)<br>vahemik: <br>- DCAT:(RDF) [vcard:Kind](https://www.w3.org/TR/vcard-rdf/#d4e1819)<br>- DCAT-AP: [Kind](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Kind) |
+| 15 | **kontaktpunkt** | [Kind](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Kind) | 0..n | Andmestiku kontakt: organisatsioon või üksikisik ning alamelementidena kontaktandmed.[^29] **Märkus**: kasutatakse vCard ontoloogiat, millest omakorda on kasutusel kolm alamelementi (nimi, e-posti aadress, telefoninumber).[^30] | viide: [dcat:contactPoint](https://www.w3.org/ns/dcat#contactPoint)<br>- DCAT: [contact point](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_contact_point)<br>- DCAT-AP: [contact point](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.contactpoint)<br>vahemik: <br>- DCAT:(RDF) [vcard:Kind](https://www.w3.org/TR/vcard-rdf/#d4e1819)<br>- DCAT-AP: [Kind](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Kind) |
 
 !!! example "Näide"
     Kultuuriministeerium, min@kul.ee, +3726282222 
@@ -702,11 +710,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="22161-kontakti-nimi"></a>
+<a id="22151-kontakti-nimi"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 16.1 | **kontakti nimi** | - | 1..1 | Kontakti täisnimi. Igas kontakti kirjes peab sisalduma täpselt üks nimi. | - |
+| 15.1 | **kontakti nimi** | - | 1..1 | Kontakti täisnimi. Igas kontakti kirjes peab sisalduma täpselt üks nimi. | - |
 
 !!! example "Näide"
     Kultuuriministeerium  
@@ -716,11 +724,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="22162-kontakti-e-posti-aadress"></a>
+<a id="22152-kontakti-e-posti-aadress"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 16.2 | **kontakti e-posti aadress** | - | 0..1 | Kontakti e-posti aadress. Igas kontakti kirjes peab sisalduma vähemalt üks kahest, kas e-posti aadress või telefoninumber. | - |
+| 15.2 | **kontakti e-posti aadress** | - | 0..1 | Kontakti e-posti aadress. Igas kontakti kirjes peab sisalduma vähemalt üks kahest, kas e-posti aadress või telefoninumber. | - |
 
 !!! example "Näide"
     min@kul.ee  
@@ -730,33 +738,33 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="22163-kontakti-telefoninumber"></a>
+<a id="22153-kontakti-telefoninumber"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 16.3 | **kontakti telefoninumber** | - | 0..1 | Kontakti telefoninumber. Igas kontaktikirjes peab sisalduma vähemalt üks kahest: kas e-posti aadress või telefoninumber. Telefoninumber esitatakse rahvusvahelisel kujul koos riigikoodiga, mille ees on plussmärk (+), näiteks +3726789012. **Märkus**: vCardi ontoloogiat kasutavas RDF-andmevahetuses esitatakse telefoninumber `tel:`-URI-na, näiteks `tel:+3726789012`. | [vcard:hasTelephone](https://www.w3.org/TR/vcard-rdf/) |
+| 15.3 | **kontakti telefoninumber** | - | 0..1 | Kontakti telefoninumber. Igas kontaktikirjes peab sisalduma vähemalt üks kahest: kas e-posti aadress või telefoninumber. Telefoninumber esitatakse rahvusvahelisel kujul koos riigikoodiga, mille ees on plussmärk (+), näiteks +3726789012. **Märkus**: vCardi ontoloogiat kasutavas RDF-andmevahetuses esitatakse telefoninumber `tel:`-URI-na, näiteks `tel:+3726789012`. | [vcard:hasTelephone](https://www.w3.org/TR/vcard-rdf/) |
 
 !!! example "Näide"
     +3726789012
 
 ---
 
-<a id="2217-levituse-identifikaator"></a>
+<a id="2216-levituse-identifikaator"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 17 | **levituse identifikaator** | - | 0..n | Viide andmestikuga seotud levituse kirjeldusele (vt [2.3 Andmestiku levituse kirjeldus](#23-andmestiku-levituse-kirjeldus)). **Märkus**: Andmehalduse määruse ja väärtuslike andmestike rakendusmääruse skoobis olevate andmestike kirjeldamisel on kohustuslik vähemalt ühe levituse kirjeldamine. | - |
+| 16 | **levituse identifikaator** | - | 0..n | Viide andmestikuga seotud levituse kirjeldusele (vt [2.3 Andmestiku levituse kirjeldus](#23-andmestiku-levituse-kirjeldus)). **Märkus**: Andmehalduse määruse ja väärtuslike andmestike rakendusmääruse skoobis olevate andmestike kirjeldamisel on kohustuslik vähemalt ühe levituse kirjeldamine. | - |
 
 !!! example "Näide"
     336a3add-efc9-40dc-8830-091205fe20a5
 
 ---
 
-<a id="2218-luhinimetus"></a>
+<a id="2217-luhinimetus"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 18 | **lühinimetus** | - | 0..1 | Andmestikule viitamisel kasutatav lühinimetus, mis on sageli akronüüm. Kui andmestik (andmekogu) on juba RIHAs kirjeldatud, kasutatakse RIHA lühinimetust. Andmekogude korral on lühinimetuse kasutamine kohustuslik. | - |
+| 17 | **lühinimetus** | - | 0..1 | Andmestikule viitamisel kasutatav lühinimetus, mis on sageli akronüüm. Kui andmestik (andmekogu) on juba RIHAs kirjeldatud, kasutatakse RIHA lühinimetust. Andmekogude korral on lühinimetuse kasutamine kohustuslik. | - |
 
 !!! example "Näide"
     haudi  
@@ -766,74 +774,74 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="2219-muu-identifikaator"></a>
+<a id="2218-muu-identifikaator"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 19 | **muu identifikaator** | [Identifier](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Identifier) | 0..n | Teisene viit andmestikule, näiteks DOI, valdkonnapõhine andmestiku identifikaator vms. **Märkus**: HVD andmestiku kirjeldusprofiili puhul soovituslik kirjelduselement. | viide:<br>- DCAT-AP: [other identifier](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.otheridentifier)<br>vahemik:<br>- DCAT-AP: [Identifier](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Identifier) |
+| 18 | **muu identifikaator** | [Identifier](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Identifier) | 0..n | Teisene viit andmestikule, näiteks DOI, valdkonnapõhine andmestiku identifikaator vms. **Märkus**: HVD andmestiku kirjeldusprofiili puhul soovituslik kirjelduselement. | viide:<br>- DCAT-AP: [other identifier](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.otheridentifier)<br>vahemik:<br>- DCAT-AP: [Identifier](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Identifier) |
 
 !!! example "Näide"
     doi: 10.1308/11340470510582432
 
 ---
 
-<a id="22191-muu-identifikaatori-tuup"></a>
+<a id="22181-muu-identifikaatori-tuup"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 19.1 | **muu identifikaatori tüüp** | - | 0..1 | Identifikaatori tüüp. | - |
+| 18.1 | **muu identifikaatori tüüp** | - | 0..1 | Identifikaatori tüüp. | - |
 
 !!! example "Näide"
     doi
 
 ---
 
-<a id="22192-muu-identifikaatori-vaartus"></a>
+<a id="22182-muu-identifikaatori-vaartus"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 19.2 | **muu identifikaatori väärtus** | - | 1..1 | Teisene viit andmestikule. | - |
+| 18.2 | **muu identifikaatori väärtus** | - | 1..1 | Teisene viit andmestikule. | - |
 
 !!! example "Näide"
     10.1308/11340470510582432
 
 ---
 
-<a id="2220-marksona"></a>
+<a id="2219-marksona"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 20 | **märksõna** | - | 0..n | Kontrollitud märksõnastikust võetud üks või mitu andmestiku sisu iseloomustavat märksõna. Märksõna on märksõnastamise käigus dokumendile (siin andmestikule) määratud termin. Märksõnastik on mõisteid tähistavate terminite, märksõnade või koodide ettekirjutatud loetelu. Andmestiku märksõnastamisel kasutatakse üldist või valdkondlikku märksõnastikku. Nendeks võivad olla Eesti märksõnastik (EMS), EuroVoc või muu. | - |
+| 19 | **märksõna** | - | 0..n | Kontrollitud märksõnastikust võetud üks või mitu andmestiku sisu iseloomustavat märksõna. Märksõna on märksõnastamise käigus dokumendile (siin andmestikule) määratud termin. Märksõnastik on mõisteid tähistavate terminite, märksõnade või koodide ettekirjutatud loetelu. Andmestiku märksõnastamisel kasutatakse üldist või valdkondlikku märksõnastikku. Nendeks võivad olla Eesti märksõnastik (EMS), EuroVoc või muu. | - |
 
 ---
 
-<a id="22201-marksona-termin"></a>
+<a id="22191-marksona-termin"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 20.1 | **märksõna termin** | [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) | 1..1 | Märksõna tekstiline esitus. | viide: [dcat:keyword](https://www.w3.org/ns/dcat#keyword)<br>- DCAT: [keyword/tag](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_keyword)<br>- DCAT-AP: [keyword](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.keyword)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) |
+| 19.1 | **märksõna termin** | [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) | 1..1 | Märksõna tekstiline esitus. | viide: [dcat:keyword](https://www.w3.org/ns/dcat#keyword)<br>- DCAT: [keyword/tag](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_keyword)<br>- DCAT-AP: [keyword](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.keyword)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) |
 
 !!! example "Näide"
     ehitus, arhitektuur
 
 ---
 
-<a id="22202-marksona-uri"></a>
+<a id="22192-marksona-uri"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 20.2 | **märksõna URI** | - | 0..1 | Märksõna viide URI-vormingus. Kui kasutatavas märksõnastikus on URI-d, siis pannakse URI iga märksõna kohta. | - |
+| 19.2 | **märksõna URI** | - | 0..1 | Märksõna viide URI-vormingus. Kui kasutatavas märksõnastikus on URI-d, siis pannakse URI iga märksõna kohta. | - |
 
 !!! example "Näide"
     https://ems.elnet.ee/id/EMS008645
 
 ---
 
-<a id="2221-valdaja"></a>
+<a id="2220-valdaja"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 21 | **valdaja** | [Agent](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Agent) | 1..1 | Andmestiku sisu haldav organisatsioon, kes andmestikku levitab. | viide: [dcterms:publisher](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#publisher)<br>- DCAT: [publisher](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_publisher)<br>- DCAT-AP: [publisher](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.publisher)<br>vahemik:<br>- DCAT-AP: [Agent](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Agent) |
+| 20 | **valdaja** | [Agent](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Agent) | 1..1 | Andmestiku sisu haldav organisatsioon, kes andmestikku levitab. | viide: [dcterms:publisher](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#publisher)<br>- DCAT: [publisher](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_publisher)<br>- DCAT-AP: [publisher](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.publisher)<br>vahemik:<br>- DCAT-AP: [Agent](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Agent) |
 
 !!! example "Näide"
     Kliimaministeerium  
@@ -841,17 +849,29 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="2222-pealkiri"></a>
+<a id="2221-pealkiri"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 22 | **pealkiri** | [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) | 1..1 | Andmekogu korral on andmestiku pealkirjaks selle pidamist reguleerivas õigusaktis toodud ametlik nimetus. Muu andmestiku puhul praktikas kasutatav täielik nimetus. Üksikutest tabelitest koosneva andmestike defineerimisel tuleb pealkirjastamisel lähtuda tabelite pealkirjastamise reeglitest. | viide: [dcterms:title](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#title)<br>- DCAT: [title](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_title)<br>- DCAT-AP: [title](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Catalogue.title)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) |
+| 21 | **pealkiri** | [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) | 1..1 | Andmekogu korral on andmestiku pealkirjaks selle pidamist reguleerivas õigusaktis toodud ametlik nimetus. Muu andmestiku puhul praktikas kasutatav täielik nimetus. Üksikutest tabelitest koosneva andmestike defineerimisel tuleb pealkirjastamisel lähtuda tabelite pealkirjastamise reeglitest. | viide: [dcterms:title](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#title)<br>- DCAT: [title](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_title)<br>- DCAT-AP: [title](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Catalogue.title)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) |
 
 !!! example "Näide"
     Andmekogu: Ehitisregister  
     Selgitus: Ehitisregistri põhimääruses on registri ametlik nimetus ehitisregister.  
     Muu andmestik (kuup): Maakondade vaheline ränne soo järgi.  
     Selgitus: Statistikaameti andmebaasis kuubi pealkiri.
+
+---
+
+<a id="2222-seos-andmestike-sarjaga"></a>
+
+| # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
+|---:|---|---|---:|---|---|
+| 22 | **seos andmestike sarjaga** | [Dataset Series](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#DatasetSeries) | 0..n | Viide andmestike sarjale, millesse kirjeldatav andmestik kuulub. Andmestik võib kuuluda mitmesse sarja. | viide: [dcat:inSeries](https://www.w3.org/ns/dcat#inSeries)<br>- DCAT: [in series](https://www.w3.org/TR/vocab-dcat-3/#Property:dataset_in_series)<br>- DCAT-AP 3.0.1: [in series](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#Dataset.inseries)<br>vahemik:<br>- DCAT: [dcat:DatasetSeries](https://www.w3.org/TR/vocab-dcat-3/#Class:Dataset_Series)<br>- DCAT-AP 3.0.1: [Dataset Series](https://semiceu.github.io/DCAT-AP/releases/3.0.1/#DatasetSeries) |
+
+!!! example "Näide"
+    https://example.org/andmestike-sarjad/rahvastikuandmed
+    Selgitus: näitlik viide andmestike sarjale, millesse andmestik kuulub.
 
 ---
 
@@ -1155,7 +1175,7 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 - [**DCAT Viide**](https://www.w3.org/TR/vocab-dcat-3/#Class:Dataset_Series)
 - **Atribuudid**
-    - Selles klassis esinevad järgmised atribuudid: *[1. andmete piirdaatumid](#241-andmete-piirdaatumid), [2. andmete uuendamise regulaarsus](#242-andmete-uuendamise-regulaarsus), [3. avalikustamise kuupäev](#243-avalikustamise-kuupaev), [4. esimene andmestik](#244-esimene-andmestik), [5. geograafiline kaetus](#245-geograafiline-kaetus), [6. kirjeldus](#246-kirjeldus), [7. kirjelduse muutmiskuupäev](#247-kirjelduse-muutmiskuupaev), [8. kontaktpunkt](#248-kontaktpunkt), [9. omanik](#249-omanik), [10. pealkiri](#2410-pealkiri), [11. viimane andmestik](#2411-viimane-andmestik)*
+    - Selles klassis esinevad järgmised atribuudid: *[1. andmete piirdaatumid](#241-andmete-piirdaatumid), [2. andmete uuendamise regulaarsus](#242-andmete-uuendamise-regulaarsus), [3. avalikustamise kuupäev](#243-avalikustamise-kuupaev), [4. esimene andmestik](#244-esimene-andmestik), [5. ruumiline kaetus](#245-ruumiline-kaetus), [6. kirjeldus](#246-kirjeldus), [7. kirjelduse muutmiskuupäev](#247-kirjelduse-muutmiskuupaev), [8. kontaktpunkt](#248-kontaktpunkt), [9. omanik](#249-omanik), [10. pealkiri](#2410-pealkiri), [11. viimane andmestik](#2411-viimane-andmestik)*
 
 ---
 
@@ -1163,14 +1183,22 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 1 | **andmete piirdaatumid** | [Period of time](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Periodoftime) | 0..1 | Andmestike sarjas sisalduvate andmete piirdaatumid. See näitab, millist ajaperioodi andmed katavad. Ajavahemiku algus- ja lõppdaatum esitatakse ISO 8601-1 kohaselt aasta (AAAA), kuu (AAAA-KK) või päeva (AAAA-KK-PP) täpsusega. Lõppdaatum võib puududa. **Märkus**: andmete piirdaatumeid ei tohi segi ajada andmekogumise või -sisestamise piirdaatumitega, samuti andmestiku kasutusele võtmise kuupäevaga. **Märkus**: algusdaatumiks arvatakse kirje tegemise (dokumenteerimise) fakti või aega, mitte seotud aeg minevikust (näiteks hoone ehitamine aastal 1882). Lõppdaatumi märkimine on võimalik ja tarvilik ainult lõpetatud andmestike kirjeldamisel. | viide: [dcterms:temporal](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#temporal)<br>- DCAT: [temporal coverage](https://www.w3.org/TR/vocab-dcat-3/#Property:dataset_temporal)<br>- DCAT-AP: [temporal coverage](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.temporalcoverage)<br>vahemik: <br>- DCAT:(RDF) [dcterms:PeriodOfTime](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#PeriodOfTime)<br>- DCAT-AP: [Period of time](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Periodoftime) |
+| 1 | **andmete piirdaatumid** | [Period of time](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Periodoftime) | 0..1 | Ajavahemik, mille jooksul on loodud andmestike sarja kuuluv algne teave. Algus- ja lõppdaatum määratakse sarja kõige varasema ja hiliseima teabekirje loomise aja järgi. Hilisem digiteerimine ega teabes kirjeldatud sündmuse aeg piirdaatumeid ei mõjuta. Daatumeid võib esitada aasta (AAAA), kuu (AAAA-KK) või päeva (AAAA-KK-PP) täpsusega. Aktiivselt täiendatava sarja puhul võib lõppdaatum puududa. | viide: [dcterms:temporal](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#temporal)<br>- DCAT: [temporal coverage](https://www.w3.org/TR/vocab-dcat-3/#Property:dataset_temporal)<br>- DCAT-AP: [temporal coverage](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.temporalcoverage)<br>vahemik:<br>- DCAT:(RDF) [dcterms:PeriodOfTime](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#PeriodOfTime)<br>- DCAT-AP: [Period of time](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Periodoftime) |
 
 !!! example "Näited"
-    1993-11-05/2007-06-30  
-    Selgitus: Andmestik katab sisus perioodi 1993-11-05/2007-06-30, mis on kohane ka piirdaatumitena märkimiseks, kuigi andmete avalikustamine toimus alles aastal 2003.
+    **Lõpetatud andmestike sari**
 
-    1993-11/  
-    Selgitus: Andmestike sarja andmed hõlmavad perioodi alates 1993. aasta novembrist. Algusdaatum on esitatud kuu täpsusega ning lõppdaatum on määramata.
+    Algusdaatum: 1920  
+    Lõppdaatum: 1950
+
+    Selgitus: sarja kuuluvad algdokumendid koostati aastatel 1920–1950.
+
+    **Aktiivselt täiendatav sari**
+
+    Algusdaatum: 1993-11  
+    Lõppdaatum: puudub
+
+    Selgitus: esimesed kirjed loodi 1993. aasta novembris ning sarja täiendatakse jätkuvalt.
 
 ---
 
@@ -1207,11 +1235,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="245-geograafiline-kaetus"></a>
+<a id="245-ruumiline-kaetus"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 5 | **geograafiline kaetus** | [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) | 0..n | Andmetega kaetud piirkond või asukoht. **Märkus**: Eesti andmestike puhul on üldjuhul kohane märkida piirkond riigi, maakonna või kohaliku omavalitsuse tasemel. **Märkus**: geograafilise kaetuse märkimisel tuleb kasutada piirkonna tekstilist nimetust (näiteks: “Harju maakond”) ja/või bounding boxvormingus koordinaatide esitust. | viide: [dcterms:spatial](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#spatial)<br>- DCAT: [spatial/geographic coverage](https://www.w3.org/TR/vocab-dcat-3/#Property:dataset_spatial)<br>- DCAT-AP: [geographical coverage](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.geographicalcoverage)<br>vahemik: <br>- DCAT:(RDF) [dcterms:Location](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#Location)<br>- DCAT-AP: [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) |
+| 5 | **ruumiline kaetus** | [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) | 0..n | Andmetega kaetud piirkond või asukoht. **Märkus**: Eesti andmestike puhul on üldjuhul kohane märkida piirkond riigi, maakonna või kohaliku omavalitsuse tasemel. **Märkus**: ruumilise kaetuse märkimisel tuleb kasutada piirkonna tekstilist nimetust (näiteks: “Harju maakond”) ja/või bounding boxvormingus koordinaatide esitust. | viide: [dcterms:spatial](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#spatial)<br>- DCAT: [spatial/geographic coverage](https://www.w3.org/TR/vocab-dcat-3/#Property:dataset_spatial)<br>- DCAT-AP: [geographical coverage](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.geographicalcoverage)<br>vahemik: <br>- DCAT:(RDF) [dcterms:Location](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#Location)<br>- DCAT-AP: [Location](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Location) |
 
 !!! example "Näide"
     Kogu Eesti;  
@@ -1295,45 +1323,45 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 - [**DCAT Viide**](https://www.w3.org/TR/vocab-dcat-3/#Class:Data_Service)
 - **Atribuudid**
-    - Selles klassis esinevad järgmised atribuudid: *[2. HVD kategooria](#252-hvd-kategooria), [3. juurdepääsutingimused](#253-juurdepaasutingimused), [4. kasutuslitsents](#254-kasutuslitsents), [5. kohalduv õigusakt](#255-kohalduv-oigusakt), [7. kontaktpunkt](#257-kontaktpunkt), [8. otspunkti kirjeldus](#258-otspunkti-kirjeldus), [9. pealkiri](#259-pealkiri), [10. viide andmestikule](#2510-viide-andmestikule), [11. viide otspunktile](#2511-viide-otspunktile), [12. viide teenuse dokumentatsioonile](#2512-viide-teenuse-dokumentatsioonile)*
+    - Selles klassis esinevad järgmised atribuudid: *[1. HVD kategooria](#251-hvd-kategooria), [2. juurdepääsutingimused](#252-juurdepaasutingimused), [3. kasutuslitsents](#253-kasutuslitsents), [4. kohalduv õigusakt](#254-kohalduv-oigusakt), [5. kontaktpunkt](#255-kontaktpunkt), [6. otspunkti kirjeldus](#256-otspunkti-kirjeldus), [7. pealkiri](#257-pealkiri), [8. viide andmestikule](#258-viide-andmestikule), [9. viide otspunktile](#259-viide-otspunktile), [10. viide teenuse dokumentatsioonile](#2510-viide-teenuse-dokumentatsioonile)*
 
 ---
 
-<a id="252-hvd-kategooria"></a>
+<a id="251-hvd-kategooria"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 2 | **HVD kategooria** | - | 0..n | Vt elemendi kasutamist andmestiku tabelis. | - |
+| 1 | **HVD kategooria** | - | 0..n | Vt elemendi kasutamist andmestiku tabelis. | - |
 
 ---
 
-<a id="253-juurdepaasutingimused"></a>
+<a id="252-juurdepaasutingimused"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 3 | **juurdepääsutingimused** | [Rights Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Rightsstatement) | 0..1 | Juhul, kui andmeteenust kasutatakse levituse pakkumiseks, võimaldab lisada viite juurdepääsutingimusi põhjalikumalt kirjeldavale veebilehele või vabatekstilise juurdepääsuõiguste kirjelduse. | viide: [dcterms:rights](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#rights)<br>- DCAT: [rights](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_rights)<br>- DCAT-AP: [access rights](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.accessrights)<br>vahemik: <br>- DCAT:(RDF) [rdfs:RightsStatement](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#RightsStatement)<br>- DCAT-AP: [Rights Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Rightsstatement) |
+| 2 | **juurdepääsutingimused** | [Rights Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Rightsstatement) | 0..1 | Juhul, kui andmeteenust kasutatakse levituse pakkumiseks, võimaldab lisada viite juurdepääsutingimusi põhjalikumalt kirjeldavale veebilehele või vabatekstilise juurdepääsuõiguste kirjelduse. | viide: [dcterms:rights](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#rights)<br>- DCAT: [rights](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_rights)<br>- DCAT-AP: [access rights](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset.accessrights)<br>vahemik: <br>- DCAT:(RDF) [rdfs:RightsStatement](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#RightsStatement)<br>- DCAT-AP: [Rights Statement](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Rightsstatement) |
 
 !!! example "Näide"
     Teenuses kasutatavad andmed on avaandmed.
 
 ---
 
-<a id="254-kasutuslitsents"></a>
+<a id="253-kasutuslitsents"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 4 | **kasutuslitsents** | [License Document](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LicenceDocument) | 0..1 | Andmeteenusele kohalduv kasutuslitsents. **Märkus**: kirjelduselemendi täitmine on kohustuslik väärtuslike andmestikega seotud andmeteenustel. Elemendi täitmisel soovitatakse kasutada Creative Commonsi litsentse.[^35] | viide: [dcterms:license](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#license)<br>- DCAT: [license](https://www.w3.org/TR/vocab-dcat-3/#Property:distribution_license)<br>- DCAT-AP: [license](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Distribution.licence)<br>vahemik: <br>- DCAT:(RDF) [dcterms:LicenseDocument](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#LicenseDocument)<br>- DCAT-AP: [License Document](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LicenceDocument) |
+| 3 | **kasutuslitsents** | [License Document](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LicenceDocument) | 0..1 | Andmeteenusele kohalduv kasutuslitsents. **Märkus**: kirjelduselemendi täitmine on kohustuslik väärtuslike andmestikega seotud andmeteenustel. Elemendi täitmisel soovitatakse kasutada Creative Commonsi litsentse.[^35] | viide: [dcterms:license](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#license)<br>- DCAT: [license](https://www.w3.org/TR/vocab-dcat-3/#Property:distribution_license)<br>- DCAT-AP: [license](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Distribution.licence)<br>vahemik: <br>- DCAT:(RDF) [dcterms:LicenseDocument](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#LicenseDocument)<br>- DCAT-AP: [License Document](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LicenceDocument) |
 
 !!! example "Näide"
     CC BY-SA 4.0
 
 ---
 
-<a id="255-kohalduv-oigusakt"></a>
+<a id="254-kohalduv-oigusakt"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 5 | **kohalduv õigusakt** | [Legal Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LegalResource) | 0..n | Viide andmeteenusele kohalduvale õigusaktile, mis reguleerib andmeteenuse osutamist ja sellele kohalduvaid nõudeid. Kohalduva õigusakti märkimine on kohustuslik kõrgväärtuslike andmestike rakendusmääruse (HVD), avaandmete direktiivi (ODD) ja Euroopa andmehalduse määruse (DGA) kohaldamisalasse kuuluvate andmeteenuste puhul. Kirjelduselementi võib kasutada ka muude õigusaktide (näiteks INSPIRE) kohaldumisel. **Märkus**: Kirjelduse koostamisel on soovitatav andmeteenusele kohalduv õigusakt täita automaatselt andmestiku kirjelduse samanimelise kirjelduselemendi sisuga.| viide:<br>- DCAT-AP: [applicable legislation](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.applicablelegislation)<br>vahemik:<br>- DCAT-AP: [Legal Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LegalResource) |
+| 4 | **kohalduv õigusakt** | [Legal Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LegalResource) | 0..n | Viide andmeteenusele kohalduvale õigusaktile, mis reguleerib andmeteenuse osutamist ja sellele kohalduvaid nõudeid. Kohalduva õigusakti märkimine on kohustuslik kõrgväärtuslike andmestike rakendusmääruse (HVD), avaandmete direktiivi (ODD) ja Euroopa andmehalduse määruse (DGA) kohaldamisalasse kuuluvate andmeteenuste puhul. Kirjelduselementi võib kasutada ka muude õigusaktide (näiteks INSPIRE) kohaldumisel. **Märkus**: Kirjelduse koostamisel on soovitatav andmeteenusele kohalduv õigusakt täita automaatselt andmestiku kirjelduse samanimelise kirjelduselemendi sisuga.| viide:<br>- DCAT-AP: [applicable legislation](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.applicablelegislation)<br>vahemik:<br>- DCAT-AP: [Legal Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#LegalResource) |
 
 !!! example "Näited"
     http://data.europa.eu/eli/reg_impl/2023/138/oj  
@@ -1347,11 +1375,11 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="257-kontaktpunkt"></a>
+<a id="255-kontaktpunkt"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 7 | **kontaktpunkt** | [Kind](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Kind) | 0..n | Kontaktandmed, mida saab kasutada andmeteenuse kohta kommentaaride edastamiseks. **Märkus**: kasutatakse vCard ontoloogiat, millest omakorda on kasutusel veebileht ja e-posti aadress. Kasutamine on kohustuslik kõrgväärtuslike andmestike rakendusmääruse (HVD) kohaldamisalasse kuuluvate andmestike andmeteenuste puhul. | viide: [dcat:contactPoint](https://www.w3.org/ns/dcat#contactPoint)<br>- DCAT: [contact point](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_contact_point)<br>- DCAT-AP: [contact point](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.contactpoint)<br>vahemik: <br>- DCAT:(RDF) [vcard:Kind](https://www.w3.org/TR/vcard-rdf/#d4e1819)<br>- DCAT-AP: [Kind](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Kind) |
+| 5 | **kontaktpunkt** | [Kind](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Kind) | 0..n | Kontaktandmed, mida saab kasutada andmeteenuse kohta kommentaaride edastamiseks. **Märkus**: kasutatakse vCard ontoloogiat, millest omakorda on kasutusel veebileht ja e-posti aadress. Kasutamine on kohustuslik kõrgväärtuslike andmestike rakendusmääruse (HVD) kohaldamisalasse kuuluvate andmestike andmeteenuste puhul. | viide: [dcat:contactPoint](https://www.w3.org/ns/dcat#contactPoint)<br>- DCAT: [contact point](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_contact_point)<br>- DCAT-AP: [contact point](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.contactpoint)<br>vahemik: <br>- DCAT:(RDF) [vcard:Kind](https://www.w3.org/TR/vcard-rdf/#d4e1819)<br>- DCAT-AP: [Kind](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Kind) |
 
 !!! example "Näide"
     https://avaandmed.ariregister.rik.ee/#ettepanekud-ja-tagasiside info@rik.ee  
@@ -1362,55 +1390,55 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="258-otspunkti-kirjeldus"></a>
+<a id="256-otspunkti-kirjeldus"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 8 | **otspunkti kirjeldus** | [Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Resource) | 0..n | Viide otspunkti kaudu kättesaadavate teenuste kirjeldusele (päringute tüübid, parameetrid jne). | viide: [dcat:endpointDescription](https://www.w3.org/ns/dcat#endpointDescription)<br>- DCAT: [endpoint description](https://www.w3.org/TR/vocab-dcat-3/#Property:data_service_endpoint_description)<br>- DCAT-AP: [endpoint description](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.endpointdescription)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Resource](https://www.w3.org/2000/01/rdf-schema#Resource)<br>- DCAT-AP: [Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Resource) |
+| 6 | **otspunkti kirjeldus** | [Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Resource) | 0..n | Viide otspunkti kaudu kättesaadavate teenuste kirjeldusele (päringute tüübid, parameetrid jne). | viide: [dcat:endpointDescription](https://www.w3.org/ns/dcat#endpointDescription)<br>- DCAT: [endpoint description](https://www.w3.org/TR/vocab-dcat-3/#Property:data_service_endpoint_description)<br>- DCAT-AP: [endpoint description](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.endpointdescription)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Resource](https://www.w3.org/2000/01/rdf-schema#Resource)<br>- DCAT-AP: [Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Resource) |
 
 !!! example "Näide"
     https://avaandmed.ariregister.rik.ee/et/ariregistri-avaandmete-api/ettevotja-lihtandmete-paring-staatuse-paring
 
 ---
 
-<a id="259-pealkiri"></a>
+<a id="257-pealkiri"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 9 | **pealkiri** | [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) | 0..1 | Andmeteenuse nimi. | viide: [dcterms:title](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#title)<br>- DCAT: [title](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_title)<br>- DCAT-AP: [title](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Catalogue.title)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) |
+| 7 | **pealkiri** | [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) | 0..1 | Andmeteenuse nimi. | viide: [dcterms:title](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#title)<br>- DCAT: [title](https://www.w3.org/TR/vocab-dcat-3/#Property:resource_title)<br>- DCAT-AP: [title](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Catalogue.title)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Literal](https://www.w3.org/2000/01/rdf-schema#Literal)<br>- DCAT-AP: [Literal](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Literal) |
 
 !!! example "Näide"
     Riigikogu liikme sõnavõttude statistika
 
 ---
 
-<a id="2510-viide-andmestikule"></a>
+<a id="258-viide-andmestikule"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 10 | **viide andmestikule** | [Dataset](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset) | 0..n | Viide andmestikule, mille andmeid andmeteenus pakub. **Märkus**: kirjelduselemendi täitmine on kohustuslik väärtuslike andmestikega seotud andmeteenustel. | viide: [dcat:servesDataset](https://www.w3.org/ns/dcat#servesdataset)<br>- DCAT: [serves dataset](https://www.w3.org/TR/vocab-dcat-3/#Property:data_service_serves_dataset)<br>- DCAT-AP: [serves dataset](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.servesdataset)<br>vahemik: <br>- DCAT:(RDF) [dcat:Dataset](https://www.w3.org/TR/vocab-dcat-3/#Class:Dataset)<br>- DCAT-AP: [Dataset](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset) |
+| 8 | **viide andmestikule** | [Dataset](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset) | 0..n | Viide andmestikule, mille andmeid andmeteenus pakub. **Märkus**: kirjelduselemendi täitmine on kohustuslik väärtuslike andmestikega seotud andmeteenustel. | viide: [dcat:servesDataset](https://www.w3.org/ns/dcat#servesdataset)<br>- DCAT: [serves dataset](https://www.w3.org/TR/vocab-dcat-3/#Property:data_service_serves_dataset)<br>- DCAT-AP: [serves dataset](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.servesdataset)<br>vahemik: <br>- DCAT:(RDF) [dcat:Dataset](https://www.w3.org/TR/vocab-dcat-3/#Class:Dataset)<br>- DCAT-AP: [Dataset](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Dataset) |
 
 !!! example "Näide"
     andmestiku ID
 
 ---
 
-<a id="2511-viide-otspunktile"></a>
+<a id="259-viide-otspunktile"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 11 | **viide otspunktile** | [Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Resource) | 1..n | Viide API peamisele otspunktile või pöördumisteele. Kasutama peaks püsivat viidet. | viide: [dcat:endpointURL](https://www.w3.org/ns/dcat#endpointURL)<br>- DCAT: [endpoint URL](https://www.w3.org/TR/vocab-dcat-3/#Property:data_service_endpoint_url)<br>- DCAT-AP: [endpoint URL](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.endpointURL)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Resource](https://www.w3.org/2000/01/rdf-schema#Resource)<br>- DCAT-AP: [Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Resource) |
+| 9 | **viide otspunktile** | [Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Resource) | 1..n | Viide API peamisele otspunktile või pöördumisteele. Kasutama peaks püsivat viidet. | viide: [dcat:endpointURL](https://www.w3.org/ns/dcat#endpointURL)<br>- DCAT: [endpoint URL](https://www.w3.org/TR/vocab-dcat-3/#Property:data_service_endpoint_url)<br>- DCAT-AP: [endpoint URL](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#DataService.endpointURL)<br>vahemik: <br>- DCAT:(RDF) [rdfs:Resource](https://www.w3.org/2000/01/rdf-schema#Resource)<br>- DCAT-AP: [Resource](https://semiceu.github.io/DCAT-AP/releases/3.0.0/#Resource) |
 
 !!! example "Näide"
     https://www.riha.ee/api/v1
 
 ---
 
-<a id="2512-viide-teenuse-dokumentatsioonile"></a>
+<a id="2510-viide-teenuse-dokumentatsioonile"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon | Viited |
 |---:|---|---|---:|---|---|
-| 12 | **viide teenuse dokumentatsioonile** | - | 0..n | Viide veebilehele, kus on kättesaadav teenuse tervikdokumentatsioon (teenuse kirjeldus ja detailid, sh teenuse kättesaadavuse kohta). **Märkus**: kirjelduselemendi täitmine on kohustuslik väärtuslike andmestikega (HVD) seotud andmeteenustel. | - |
+| 10 | **viide teenuse dokumentatsioonile** | - | 0..n | Viide veebilehele, kus on kättesaadav teenuse tervikdokumentatsioon (teenuse kirjeldus ja detailid, sh teenuse kättesaadavuse kohta). **Märkus**: kirjelduselemendi täitmine on kohustuslik väärtuslike andmestikega (HVD) seotud andmeteenustel. | - |
 
 !!! example "Näide"
     https://opendata.digilugu.ee/docs/#/et/howto
@@ -1849,7 +1877,7 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 ## 3.1 Andmesõnastiku kirjeldus
 
 - **Atribuudid**
-    - Selles klassis esinevad järgmised atribuudid: *[1. kasutusele võtmise kuupäev](#311-kasutusele-votmise-kuupaev), [2. kirjeldus](#312-kirjeldus), [3. nimi](#313-nimi), [4. valdaja](#314-valdaja), [7. URI](#317-uri), [8. viimase muutmise kuupäev](#318-viimase-muutmise-kuupaev)*
+    - Selles klassis esinevad järgmised atribuudid: *[1. kasutusele võtmise kuupäev](#311-kasutusele-votmise-kuupaev), [2. kirjeldus](#312-kirjeldus), [3. nimi](#313-nimi), [4. valdaja](#314-valdaja), [5. URI](#315-uri), [6. viimase muutmise kuupäev](#316-viimase-muutmise-kuupaev)*
 
 ---
 
@@ -1897,22 +1925,22 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="317-uri"></a>
+<a id="315-uri"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon |
 |---:|---|---|---:|---|
-| 7 | **URI** | - | 0..1 | Vastavalt kokkuleppele konstrueeritud viide URI-vormingus. **Märkus**: sõnastiku URI täidab RIHAKE automaatselt, viide võetakse andmesõnastike jaoks kasutusele koos RIHAKEse juurutamisega. |
+| 5 | **URI** | - | 0..1 | Vastavalt kokkuleppele konstrueeritud viide URI-vormingus. **Märkus**: sõnastiku URI täidab RIHAKE automaatselt, viide võetakse andmesõnastike jaoks kasutusele koos RIHAKEse juurutamisega. |
 
 !!! example "Näide"
     http://rihake/70006317/BV/12c6725b-3778-a5ab-7445-2635d99ea4e7
 
 ---
 
-<a id="318-viimase-muutmise-kuupaev"></a>
+<a id="316-viimase-muutmise-kuupaev"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon |
 |---:|---|---|---:|---|
-| 8 | **viimase muutmise kuupäev** | - | 0..1 | Sõnastiku viimase muutmise kuupäev. Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP). |
+| 6 | **viimase muutmise kuupäev** | - | 0..1 | Sõnastiku viimase muutmise kuupäev. Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP). |
 
 !!! example "Näide"
     2021-10-19
@@ -2085,7 +2113,7 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 ## 3.3 Ärisõnastiku kirjeldus
 
 - **Atribuudid**
-    - Selles klassis esinevad järgmised atribuudid: *[1. kasutusele võtmise kuupäev](#331-kasutusele-votmise-kuupaev), [2. kirjeldus](#332-kirjeldus), [3. nimi](#333-nimi), [4. omanik](#334-omanik), [5. seotud sõnastiku nimi](#335-seotud-sonastiku-nimi), [6. seotud sõnastiku URI](#336-seotud-sonastiku-uri), [7. URI](#337-uri), [8. viimase muutmise kuupäev](#338-viimase-muutmise-kuupaev)*
+    - Selles klassis esinevad järgmised atribuudid: *[1. kasutusele võtmise kuupäev](#331-kasutusele-votmise-kuupaev), [2. kirjeldus](#332-kirjeldus), [3. nimi](#333-nimi), [4. valdaja](#334-valdaja), [5. seotud sõnastik](#335-seotud-sonastik), [5.1. seotud sõnastiku nimi](#3351-seotud-sonastiku-nimi), [5.2. seotud sõnastiku URI](#3352-seotud-sonastiku-uri), [6. viimase muutmise kuupäev](#336-viimase-muutmise-kuupaev)*
 
 ---
 
@@ -2126,58 +2154,52 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 ---
 
-<a id="334-omanik"></a>
+<a id="334-valdaja"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon |
 |---:|---|---|---:|---|
-| 4 | **omanik** | - | 1..n | Sõnastikku haldava isiku nimi. |
+| 4 | **valdaja** | - | 1..n | Ärisõnastiku haldamise eest vastutava organisatsiooni nimi. |
 
 !!! example "Näide"
-    Mari Maasikas
+    Statistikaamet
 
 ---
 
-<a id="335-seotud-sonastiku-nimi"></a>
+<a id="335-seotud-sonastik"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon |
 |---:|---|---|---:|---|
-| 5 | **seotud sõnastiku nimi** | - | 0..n | Viide sõnastikus kasutatava teise sõnastiku pealkirjale. **Märkus**: RIHAKEses viide nii andmesõnastikule, valdkonna sõnastikule kui ka üldisele märksõnastikule. |
-
-!!! example "Näide"
-    Loomeliitude andmekogu (LLA) andmesõnastik  
-    Kultuurivaldkonna sõnastik  
-    Eesti Märksõnastik
+| 5 | **seotud sõnastik** | - | 0..n | Viide teisele sõnastikule, millega ärisõnastik on seotud terminitevaheliste seoste kaudu. Seotud sõnastikku kirjeldatakse nimetuse ja URI abil. |
 
 ---
 
-<a id="336-seotud-sonastiku-uri"></a>
+<a id="3351-seotud-sonastiku-nimi"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon |
 |---:|---|---|---:|---|
-| 6 | **seotud sõnastiku URI** | - | 0..n | Viide seotud sõnastiku URI-le, esitatakse URI-vormingus. **Märkus**: RIHAKEse rakendus võimaldab seotud sõnastiku valimist kasutajaliideses, URI täidetakse rakenduse poolt automaatselt. |
+| 5.1 | **seotud sõnastiku nimi** | - | 1..1 | Ärisõnastikuga seotud teise sõnastiku nimetus. |
 
 !!! example "Näide"
-    http://rihake/70006317/BV/12c6725b-3778-a5ab-7445-2635d
+    Loomeliitude andmekogu (LLA) andmesõnastik
 
 ---
 
-<a id="337-uri"></a>
+<a id="3352-seotud-sonastiku-uri"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon |
 |---:|---|---|---:|---|
-| 7 | **URI** | - | 0..1 | Vastavalt kokkuleppele konstrueeritud viide URI-vormingus. **Märkus**: sõnastiku URI täidab RIHAKE automaatselt, viide võetakse ärisõnastike jaoks kasutusele koos RIHAKEse juurutamisega. |
+| 5.2 | **seotud sõnastiku URI** | - | 0..1 | URI-vormingus viide seotud sõnastikule. |
 
 !!! example "Näide"
-    http://rihake/70006317/BV/12c6725b-3778-a5ab-7445-2635d99ea4e7  
-    Selgitus: ühele ärisõnastikule vastav URI.
+    https://example.org/sonastikud/12345
 
 ---
 
-<a id="338-viimase-muutmise-kuupaev"></a>
+<a id="336-viimase-muutmise-kuupaev"></a>
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon |
 |---:|---|---|---:|---|
-| 8 | **viimase muutmise kuupäev** | - | 0..1 | Sõnastiku viimase muutmise kuupäev. Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP). |
+| 6 | **viimase muutmise kuupäev** | - | 0..1 | Sõnastiku viimase muutmise kuupäev. Kuupäev esitatakse ISO 8601-1 vormingus (AAAA-KK-PP). |
 
 !!! example "Näide"
     2021-10-19
@@ -2292,10 +2314,10 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 
 | # | Atribuut | Vahemik | Kardinaalsus | Definitsioon |
 |---:|---|---|---:|---|
-| 8.1 | **seotud termin** | - | 1..n | Kasutusel olevat mõistet tähistav termin, tavaliselt üks või mitu selget erialast tähendust omavat sõna. |
+| 8.1 | **seotud termin** | - | 1..1 | Kasutusel olevat mõistet tähistav termin, tavaliselt üks või mitu selget erialast tähendust omavat sõna. |
 
 !!! example "Näide"
-    patsient; tervisekaart; hüvitis
+    patsient
 
 ---
 
@@ -2382,7 +2404,7 @@ Kirjeldused põhinevad suures osas standardi DCAT-AP 3.0.0 versioonil. Lisatud o
 [^26]: Euroopa Parlamendi ja nõukogu määrus (EL) 2022/868, 30. mai 2022, Euroopa andmehalduse kohta ning millega muudetakse määrust (EL) 2018/1724 ([andmehalduse määrus](https://eur-lex.europa.eu/legal-content/ET/TXT/?uri=CELEX:32022R0868)).
 [^27]: [ISO 8601-1:2019 Date and time — Representations for information interchange — Part 1: Basic rules.](https://www.iso.org/standard/70907.html) Kuupäeva sisestamise kuju rakendustes on sellest esitusvormingust erinev ning tavaliselt kujul PP-KK-AAAA.
 [^28]: [ISO 639-2:1998 Codes for the representation of names of languages — Part 2: Alpha-3 code](https://www.iso.org/standard/4767.html)
-[^29]: Kontaktpunkti alamelementide kohustuslikkus ja korduvus kehtivad ühe kontakti kontekstis. Näiteks võib igas kontakti kirjes olla täpselt üks nimi, samas ei pruugi andmestiku kirjelduses kontakt olla üldse kirjeldatud (kontakti element ei ole kohutuslik) või on kirjeldatud mitu kontakti (kontakti element on korduv).
+[^29]: Kontaktpunkti alamelementide kohustuslikkus ja korduvus kehtivad ühe kontakti kontekstis. Näiteks võib igas kontakti kirjes olla täpselt üks nimi, samas ei pruugi andmestiku kirjelduses kontakt olla üldse kirjeldatud (kontakti element ei ole kohustuslik) või on kirjeldatud mitu kontakti (kontakti element on korduv).
 [^30]: [vCard Ontology - for describing People and Organizations (22 May 2014)](https://www.w3.org/TR/vcard-rdf/)
 [^31]: [DCMI Type Vocabulary (2012-06-14)](https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/)
 [^32]: [Creative Commons licenses](https://creativecommons.org/share-your-work/cclicenses/)
